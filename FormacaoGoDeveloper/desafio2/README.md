@@ -1,4 +1,4 @@
-# Desafio 2: Estruturas de repetição em Go
+# Desafio 2: Resolvendo Problemas Númericos com Go
 
 Este projeto foi desenvolvido como parte da formação **Go Developer** da [DIO](https://www.dio.me/).
 
