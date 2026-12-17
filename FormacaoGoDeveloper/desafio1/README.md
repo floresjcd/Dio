@@ -4,6 +4,11 @@ Este projeto foi desenvolvido como parte da formação **Go Developer** da [DIO]
 
 O desafio consiste em exibir a temperatura de ebulição da água em **Kelvin** e converter esse valor para **Celsius**.
 
+## Arquivos do projeto
+
+- [`desafio.go`](desafio.go): implementação da conversão.
+- [`desafio-1.png`](desafio-1.png): imagem de referência do desafio.
+
 ## Objetivo
 
 Praticar os fundamentos da linguagem Go, incluindo:
@@ -64,6 +69,14 @@ No Windows, execute o arquivo gerado com:
 .\desafio.exe
 ```
 
+## Compilação
+
+Para compilar o programa sem executar:
+
+```bash
+go build desafio.go
+```
+
 ## Saída esperada
 
 ```text
@@ -74,8 +87,9 @@ A temperatura de ebulição da água em Kelvin é: 373.15
 ## Estrutura do projeto
 
 ```text
-desafio/
+desafio1/
 ├── desafio.go
+├── desafio-1.png
 └── README.md
 ```
 
